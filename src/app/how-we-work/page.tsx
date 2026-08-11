@@ -1,3 +1,5 @@
+import { SiteShell } from "@/components/site-shell";
+
 const points = [
   "Overlap hours committed in US Eastern and Central time.",
   "A fixed-scope first engagement so the client can exit cheaply if the fit is wrong.",
@@ -9,7 +11,8 @@ const points = [
 
 export default function HowWeWorkPage() {
   return (
-    <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
+    <SiteShell>
+      <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
       <div className="max-w-3xl">
         <p className="text-sm font-semibold uppercase tracking-[0.35em] text-emerald-300">How we work</p>
         <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
@@ -29,6 +32,7 @@ export default function HowWeWorkPage() {
           ))}
         </ul>
       </div>
-    </div>
+      </div>
+    </SiteShell>
   );
 }

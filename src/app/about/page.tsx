@@ -1,6 +1,9 @@
+import { SiteShell } from "@/components/site-shell";
+
 export default function AboutPage() {
   return (
-    <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
+    <SiteShell>
+      <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
       <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.35em] text-emerald-300">About</p>
@@ -32,6 +35,7 @@ export default function AboutPage() {
           </p>
         </div>
       </div>
-    </div>
+      </div>
+    </SiteShell>
   );
 }

@@ -1,6 +1,9 @@
+import { SiteShell } from "@/components/site-shell";
+
 export default function ContactPage() {
   return (
-    <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
+    <SiteShell>
+      <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
       <div className="max-w-3xl">
         <p className="text-sm font-semibold uppercase tracking-[0.35em] text-emerald-300">Contact</p>
         <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
@@ -26,6 +29,7 @@ export default function ContactPage() {
           </ul>
         </div>
       </div>
-    </div>
+      </div>
+    </SiteShell>
   );
 }

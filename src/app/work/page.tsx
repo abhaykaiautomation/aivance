@@ -1,3 +1,5 @@
+import { SiteShell } from "@/components/site-shell";
+
 const caseStudies = [
   {
     title: "Operations workflow automation for a mid-market services firm",
@@ -15,7 +17,8 @@ const caseStudies = [
 
 export default function WorkPage() {
   return (
-    <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
+    <SiteShell>
+      <div className="mx-auto flex max-w-7xl flex-col gap-12 px-4 py-20 sm:px-6 lg:px-8">
       <div className="max-w-3xl">
         <p className="text-sm font-semibold uppercase tracking-[0.35em] text-emerald-300">Work</p>
         <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
@@ -34,6 +37,7 @@ export default function WorkPage() {
           </article>
         ))}
       </div>
-    </div>
+      </div>
+    </SiteShell>
   );
 }
